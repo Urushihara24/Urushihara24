@@ -61,6 +61,7 @@ Open-source Python automation for marketplace sellers: competitor monitoring, se
 
 | Case study | Scope | Evidence and outcome |
 |---|---|---|
+| **[Aeroflot — Ski Resort Landing](https://github.com/Urushihara24/aeroflot-qa-case)** | Web · Mobile · Figma parity · Responsive · Performance | **151 test cases**, **7 defects**, **18 viewports** |
 | **[AI SaaS Platform](https://github.com/Urushihara24/commercial-ai-saas-qa)** | AI runtime · agents · HTTP/OpenAPI integrations · responsive/E2E | **150+ checks**, **20+ defects**, P0/P1 risk coverage |
 | **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** | Web · Mobile · Android TV · Billing · Integrations · Migration | **228-case suite**, **45 documented defects** |
 | **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** | Android · Admin · API · PostgreSQL · Stripe · Logcat | **150+ cases**, release-blocking payment/profile failures localized |
@@ -163,10 +164,11 @@ Make a release decision
 ## 📌 Start here
 
 1. **[monitoring-bot](https://github.com/Urushihara24/monitoring-bot)** — production Python automation, integrations, safety controls and operations.
-2. **[commercial-ai-saas-qa](https://github.com/Urushihara24/commercial-ai-saas-qa)** — commercial QA methodology, E2E coverage and sanitized defect evidence.
-3. **[Telaboro-QA-Case-](https://github.com/Urushihara24/Telaboro-QA-Case-)** — Android/API/payment investigation with Logcat evidence.
-4. **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** — broad release-readiness assessment across Web/Mobile/TV.
-5. **[Exportum Bot](https://github.com/Urushihara24/Exportum_bot)** — production Telegram automation for agricultural logistics workflows, multi-role state transitions, reporting and CI.
+2. **[aeroflot-qa-case](https://github.com/Urushihara24/aeroflot-qa-case)** — commercial pre-release QA of a branded travel landing page, cross-device coverage and performance diagnostics.
+3. **[commercial-ai-saas-qa](https://github.com/Urushihara24/commercial-ai-saas-qa)** — commercial QA methodology, E2E coverage and sanitized defect evidence.
+4. **[Telaboro-QA-Case-](https://github.com/Urushihara24/Telaboro-QA-Case-)** — Android/API/payment investigation with Logcat evidence.
+5. **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** — broad release-readiness assessment across Web/Mobile/TV.
+6. **[Exportum Bot](https://github.com/Urushihara24/Exportum_bot)** — production Telegram automation for agricultural logistics workflows, multi-role state transitions, reporting and CI.
 
 <div align="center">
 
