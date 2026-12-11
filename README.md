@@ -29,7 +29,7 @@ My strongest area is production-oriented manual QA with technical diagnostics: p
 
 | Case study | Scope | Evidence and outcome |
 |---|---|---|
-
+| **[Aeroflot — Ski Resort Landing](https://github.com/Urushihara24/aeroflot-qa-case)** | Web · Mobile · Figma parity · Responsive · Performance | **151 test cases**, **7 defects**, **18 viewports** |
 | **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** | Web · Mobile · Android TV · Billing · Integrations · Migration | **228-case suite**, **45 documented defects** |
 | **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** | Android · Admin · API · PostgreSQL · Stripe · Logcat | **150+ cases**, release-blocking payment/profile failures localized |
 | **[AI SaaS Platform](https://github.com/Urushihara24/commercial-ai-saas-qa)** | AI runtime · agents · HTTP/OpenAPI integrations · responsive/E2E | **150+ checks**, **20+ defects**, P0/P1 risk coverage |
