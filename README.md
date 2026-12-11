@@ -2,13 +2,9 @@
 
 # 👋 Vsevolod Samoylov
 
-### QA Engineer · Python · API · Backend · Automation
+### Manual QA Engineer (Middle) · Web · Mobile · REST API · SQL
 
-<img src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="100%" alt="Pixel art coding animation">
-
-<br>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00F0FF&center=true&vCenter=true&width=820&lines=I+test+products%2C+not+just+interfaces;UI+%E2%80%A2+API+%E2%80%A2+Database+%E2%80%A2+Logs;Payments+%E2%80%A2+Integrations+%E2%80%A2+Failure+Recovery;Python+%E2%80%A2+pytest+%E2%80%A2+Playwright+%E2%80%A2+FastAPI)](https://github.com/DenverCoder1/readme-typing-svg)
+**Release acceptance · Functional and regression testing · API and data validation · Technical defect investigation**
 
 <br>
 
@@ -20,12 +16,33 @@
 
 ## 🧭 About me
 
-I'm a **QA Engineer** working across the full product path — **UI → API → database → logs → integrations → failure recovery → release decision**.
+I'm a **Manual QA Engineer** working across the full product path — **UI → API → database → logs → integrations → failure recovery → release decision**.
 
-My strongest area is production-oriented manual QA with technical diagnostics: payments, authorization, state transitions, mobile/web behavior, third-party integrations and backend failures. I use Python for API automation, test tooling and production automation projects.
+My strongest area is production-oriented manual QA with technical diagnostics: payments, authorization, state transitions, mobile/web behavior, third-party integrations and backend failures. I organize testing from requirements analysis to release acceptance, with reproducible defect reports and traceable test documentation. I test mobile builds on physical iPhone and Android devices. Python and automation are complementary technical skills.
 
 > **Good testing is not about clicking through every screen.**  
 > It's about understanding what can break — and collecting enough evidence to prove what actually broke.
+
+---
+
+## 🔬 Commercial QA work
+
+| Case study | Scope | Evidence and outcome |
+|---|---|---|
+
+| **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** | Web · Mobile · Android TV · Billing · Integrations · Migration | **228-case suite**, **45 documented defects** |
+| **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** | Android · Admin · API · PostgreSQL · Stripe · Logcat | **150+ cases**, release-blocking payment/profile failures localized |
+| **[AI SaaS Platform](https://github.com/Urushihara24/commercial-ai-saas-qa)** | AI runtime · agents · HTTP/OpenAPI integrations · responsive/E2E | **150+ checks**, **20+ defects**, P0/P1 risk coverage |
+| **[Mailshade](https://github.com/Urushihara24/mailshade-qa-case)** | Chrome extension · Gmail · exploratory · UX · localization | **19 findings** with screenshots/video/CSV evidence |
+| **[Android TV QA](https://github.com/Urushihara24/qa-android-tv-case)** | Playback · cache · offline USB · schedules | scenario-based defects with runtime evidence |
+
+---
+
+## 🧪 QA assessment / test assignment
+
+| Case study | Scope | Evidence and outcome |
+|---|---|---|
+| **[ChatPlace](https://github.com/Urushihara24/chatplace-qa-test)** | Telegram bot · API · paywall · traceability | release **NO-GO** with acceptance criteria, risks and blocker evidence |
 
 ---
 
@@ -54,20 +71,6 @@ Open-source Python automation for marketplace sellers: competitor monitoring, se
 - non-root Docker runtime, health checks, CI and security verification.
 
 [Repository →](https://github.com/Urushihara24/monitoring-bot) · [Stable release →](https://github.com/Urushihara24/monitoring-bot/releases/latest) · [Safe demo →](https://github.com/Urushihara24/monitoring-bot#try-it-safely--no-seller-credentials) · [Architecture →](https://github.com/Urushihara24/monitoring-bot/blob/main/docs/ARCHITECTURE.md)
-
----
-
-## 🔬 Commercial QA work
-
-| Case study | Scope | Evidence and outcome |
-|---|---|---|
-| **[Aeroflot — Ski Resort Landing](https://github.com/Urushihara24/aeroflot-qa-case)** | Web · Mobile · Figma parity · Responsive · Performance | **151 test cases**, **7 defects**, **18 viewports** |
-| **[AI SaaS Platform](https://github.com/Urushihara24/commercial-ai-saas-qa)** | AI runtime · agents · HTTP/OpenAPI integrations · responsive/E2E | **150+ checks**, **20+ defects**, P0/P1 risk coverage |
-| **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** | Web · Mobile · Android TV · Billing · Integrations · Migration | **228-case suite**, **45 documented defects** |
-| **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** | Android · Admin · API · PostgreSQL · Stripe · Logcat | **150+ cases**, release-blocking payment/profile failures localized |
-| **[ChatPlace](https://github.com/Urushihara24/chatplace-qa-test)** | Telegram bot · API · paywall · traceability | release **NO-GO** with acceptance criteria, risks and blocker evidence |
-| **[Mailshade](https://github.com/Urushihara24/mailshade-qa-case)** | Chrome extension · Gmail · exploratory · UX · localization | **19 findings** with screenshots/video/CSV evidence |
-| **[Android TV QA](https://github.com/Urushihara24/qa-android-tv-case)** | Playback · cache · offline USB · schedules | scenario-based defects with runtime evidence |
 
 ---
 
@@ -163,12 +166,12 @@ Make a release decision
 
 ## 📌 Start here
 
-1. **[monitoring-bot](https://github.com/Urushihara24/monitoring-bot)** — production Python automation, integrations, safety controls and operations.
-2. **[aeroflot-qa-case](https://github.com/Urushihara24/aeroflot-qa-case)** — commercial pre-release QA of a branded travel landing page, cross-device coverage and performance diagnostics.
-3. **[commercial-ai-saas-qa](https://github.com/Urushihara24/commercial-ai-saas-qa)** — commercial QA methodology, E2E coverage and sanitized defect evidence.
-4. **[Telaboro-QA-Case-](https://github.com/Urushihara24/Telaboro-QA-Case-)** — Android/API/payment investigation with Logcat evidence.
-5. **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** — broad release-readiness assessment across Web/Mobile/TV.
-6. **[Exportum Bot](https://github.com/Urushihara24/Exportum_bot)** — production Telegram automation for agricultural logistics workflows, multi-role state transitions, reporting and CI.
+1. **[Aeroflot QA](https://github.com/Urushihara24/aeroflot-qa-case)** — commercial pre-release QA, cross-device coverage and performance diagnostics.
+2. **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** — release-readiness assessment across Web/Mobile/TV, billing and integrations.
+3. **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** — Android/API/payment investigation with Logcat evidence.
+4. **[AI SaaS QA](https://github.com/Urushihara24/commercial-ai-saas-qa)** — commercial QA methodology, E2E coverage and sanitized defect evidence.
+5. **[monitoring-bot](https://github.com/Urushihara24/monitoring-bot)** — supplementary Python engineering, integrations and safety controls.
+6. **[Exportum Bot](https://github.com/Urushihara24/Exportum_bot)** — supplementary Python engineering, multi-role workflows and reporting.
 
 <div align="center">
 
