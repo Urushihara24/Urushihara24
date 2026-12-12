@@ -16,7 +16,7 @@ I test products before release, trace failures from the UI through the API and d
 | :--- | :--- |
 | **[Aeroflot](https://github.com/Urushihara24/aeroflot-qa-case)** · Web acceptance | Compared a promo landing page with Figma at **18 viewport sizes** and reported **7 distinct defects**. |
 | **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** · SaaS regression | **204 of 228** planned checks completed across web, mobile and Android TV. Documented **45 defects**, including **10 integration defects**. |
-| **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** · Marketplace | Tested Android, the web admin panel and payment integration. Identified **3 release blockers**, including a payment stuck after the payment flow returned a success result. |
+| **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** · Marketplace | Tested Android, the web admin panel and payment integration. Found a **release-blocking payment issue**: a successful payment flow could leave the transaction pending. |
 | **[Offline messenger](https://github.com/Urushihara24/ios-offline-messenger-qa-case)** · iOS diagnostics | Reproduced a crash **twice on a physical iPhone 13** and matched the crash reports to the failing screen. |
 | **[AI SaaS](https://github.com/Urushihara24/commercial-ai-saas-qa)** · End-to-end QA | Checked agent workflows, API integrations and error states. The public case includes anonymized QA artifacts. |
 | **[Mailshade](https://github.com/Urushihara24/mailshade-qa-case)** · Chrome extension | Logged **19 findings** in exploratory testing, including a defect in a core feature. |
