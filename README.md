@@ -1,38 +1,39 @@
-# Hey, I’m Vsevolod 👋
-
-**Manual QA · Web · iOS & Android · REST API · PostgreSQL**
-
-I like the bugs that make you follow the evidence from one layer to the next. A tap fails, the API tells one story, and the logs tell another. I test releases on real devices, follow those clues, and leave the team with a reproducible report and a clear fix-first list.
-
-[Portfolio](https://vsevolodqa.ru/) · [Discuss a release on Telegram](https://t.me/vsevolod_qa)
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="500" alt="Pixel art: typing at a keyboard">
+  <img src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="360" alt="Pixel art: typing at a keyboard">
 </p>
 
-## A few projects I’ve tested
+# Vsevolod Samoylov · Manual QA Engineer
 
-- **[Aeroflot · Web acceptance](https://github.com/Urushihara24/aeroflot-qa-case)** — Checked the ski resort landing page against Figma across 18 viewport sizes and documented seven distinct defects.
-- **[PRTV.pro · SaaS regression](https://github.com/Urushihara24/prtv-pro-test-case)** — Completed 204 of 228 planned tests across web, mobile and Android TV. Documented 45 defects, including 10 integration defects.
-- **[Offline messenger · iOS crash investigation](https://github.com/Urushihara24/ios-offline-messenger-qa-case)** — Reproduced a crash twice on a physical iPhone 13 and compared the two crash reports to isolate the failing screen.
-- **[AI SaaS · End-to-end testing](https://github.com/Urushihara24/commercial-ai-saas-qa)** — Checked agent workflows, API integrations, and error states. The case includes anonymized QA artifacts.
-- **[Mailshade · Chrome extension](https://github.com/Urushihara24/mailshade-qa-case)** — Exploratory testing with 19 findings and supporting evidence.
+**Web · iOS & Android · REST API · PostgreSQL**
 
-## Sample release decision
+I test products before release, trace failures from the UI through the API and data, and give developers the evidence they need to reproduce a bug. My reports make it clear what to fix before shipping and what can wait.
 
-[ChatPlace · Test assignment](https://github.com/Urushihara24/chatplace-qa-test): The API returned `200 OK`, but the channel list was empty and paid onboarding could not continue. I documented the blocker, the affected checks, and why I recommended holding the release.
+[Explore my portfolio](https://vsevolodqa.ru/) · [Discuss a release on Telegram](https://t.me/vsevolod_qa)
 
-## Behind a bug report
+## Selected QA cases
 
-![QA workflow: trace a failure from the UI through the API and data, then retest](assets/release-trace.gif)
+| Case | What I checked and found |
+| :--- | :--- |
+| **[Aeroflot](https://github.com/Urushihara24/aeroflot-qa-case)** · Web acceptance | Compared a promo landing page with Figma at **18 viewport sizes** and reported **7 distinct defects**. |
+| **[PRTV.pro](https://github.com/Urushihara24/prtv-pro-test-case)** · SaaS regression | **204 of 228** planned checks completed across web, mobile and Android TV. Documented **45 defects**, including **10 integration defects**. |
+| **[Telaboro](https://github.com/Urushihara24/Telaboro-QA-Case-)** · Marketplace | Tested Android, the web admin panel and payment integration. Identified **3 release blockers**, including a payment stuck after the payment flow returned a success result. |
+| **[Offline messenger](https://github.com/Urushihara24/ios-offline-messenger-qa-case)** · iOS diagnostics | Reproduced a crash **twice on a physical iPhone 13** and matched the crash reports to the failing screen. |
+| **[AI SaaS](https://github.com/Urushihara24/commercial-ai-saas-qa)** · End-to-end QA | Checked agent workflows, API integrations and error states. The public case includes anonymized QA artifacts. |
+| **[Mailshade](https://github.com/Urushihara24/mailshade-qa-case)** · Chrome extension | Logged **19 findings** in exploratory testing, including a defect in a core feature. |
 
-## What I test
+> **A sample release decision:** In my [ChatPlace test assignment](https://github.com/Urushihara24/chatplace-qa-test), the API returned `200 OK`, but paid onboarding still couldn't continue. I documented the blocker and the downstream checks it prevented, and recommended holding the release.
+
+## How I work
+
+<p align="center">
+  <img src="assets/release-trace.gif" width="600" alt="QA workflow: follow a failure through UI, API and data, then retest">
+</p>
 
 - **Release acceptance:** test against requirements or Figma and flag what blocks launch.
 - **Regression and retesting:** verify fixes and check the flows most likely to break.
-- **API and data:** validate responses, integration behavior, and data consistency with Postman and PostgreSQL.
-- **Mobile:** check builds on physical iPhone and Android devices, and capture evidence with DevTools, Charles, Logcat, or logs.
+- **API and data:** validate responses, integration behavior and data consistency with Postman and PostgreSQL.
+- **Mobile:** test on physical iPhone and Android devices; investigate issues with Charles, Logcat or crash reports.
 
 Python complements my manual QA work: [API regression suite](https://github.com/Urushihara24/DummyJSON_Test) · [Exportum Bot](https://github.com/Urushihara24/Exportum_bot).
 
-**Planning a release?** [Send the product link, target platforms, and release date](https://t.me/vsevolod_qa). I’ll suggest what to test first and estimate the effort.
+**Planning a release?** [Send the product link, target platforms and release date](https://t.me/vsevolod_qa). I’ll suggest what to test first and estimate the effort.
