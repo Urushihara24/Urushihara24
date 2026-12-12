@@ -1,14 +1,16 @@
-# Vsevolod Samoylov · Manual QA Engineer
+# Hey, I’m Vsevolod 👋
 
-**Web · iOS & Android · REST API · PostgreSQL**
+**Manual QA · Web · iOS & Android · REST API · PostgreSQL**
 
-I test release candidates, reproduce defects on real devices, and trace failures across the UI, API, database, and logs. You get prioritized bug reports with reproduction steps, evidence, and a clear recommendation on what to fix before launch.
+I like the bugs that make you follow the evidence from one layer to the next. A tap fails, the API tells one story, and the logs tell another. I test releases on real devices, follow those clues, and leave the team with a reproducible report and a clear fix-first list.
 
 [Portfolio](https://vsevolodqa.ru/) · [Discuss a release on Telegram](https://t.me/vsevolod_qa)
 
-![QA workflow: trace a failure from the UI through the API and data, then retest](assets/release-trace.gif)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="500" alt="Pixel art: typing at a keyboard">
+</p>
 
-## Selected commercial work
+## A few projects I’ve tested
 
 - **[Aeroflot · Web acceptance](https://github.com/Urushihara24/aeroflot-qa-case)** — Checked the ski resort landing page against Figma across 18 viewport sizes and documented seven distinct defects.
 - **[PRTV.pro · SaaS regression](https://github.com/Urushihara24/prtv-pro-test-case)** — Completed 204 of 228 planned tests across web, mobile and Android TV. Documented 45 defects, including 10 integration defects.
@@ -20,7 +22,11 @@ I test release candidates, reproduce defects on real devices, and trace failures
 
 [ChatPlace · Test assignment](https://github.com/Urushihara24/chatplace-qa-test): The API returned `200 OK`, but the channel list was empty and paid onboarding could not continue. I documented the blocker, the affected checks, and why I recommended holding the release.
 
-## How I can help
+## Behind a bug report
+
+![QA workflow: trace a failure from the UI through the API and data, then retest](assets/release-trace.gif)
+
+## What I test
 
 - **Release acceptance:** test against requirements or Figma and flag what blocks launch.
 - **Regression and retesting:** verify fixes and check the flows most likely to break.
